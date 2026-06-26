@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+h1 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-top: 50px;
+}
+
+h3 {
+  text-align: center;
+}
